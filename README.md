@@ -46,7 +46,7 @@ No sign-up. No fluff. Just honest feedback.
 
 ```bash
 # Clone the repo
-git clone https://github.com/Amannazare/ResumeIQ.git
+git clone https://github.com/dhirajkadam9/ResumeIQ-Analyzer.git
 cd ResumeIQ
 
 # Install dependencies
