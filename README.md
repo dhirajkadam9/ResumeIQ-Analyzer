@@ -47,7 +47,7 @@ No sign-up. No fluff. Just honest feedback.
 ```bash
 # Clone the repo
 git clone https://github.com/dhirajkadam9/ResumeIQ-Analyzer.git
-cd ResumeIQ
+cd ResumeIQ-Analyzer
 
 # Install dependencies
 npm install   # or pip install -r requirements.txt
